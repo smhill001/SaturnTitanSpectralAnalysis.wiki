@@ -6,6 +6,7 @@ This repo was created to contain the relatively small number of specialty codes 
 * 20130612UT - C8 0.2 m telescope, NIR + VIS, combined disk and rings, Titan separate
 * 20140629UT - Pentax 0.032 m lens, NIR + VIS, combined disk and rings, no Titan?
 * 20180913UT - Pentax 0.032 m lens, VIS only, combined disk and rings, low SNR Titan
+
 The 1996 observations were processed using antique IDL codes. But both the resulting 1D spectra as text files and the FITS files still exist and so could be reprocessed from any stage.
 The 2013 and 2014 1D data were extracted using RSPEC and then all further processing was done by individual, date-specific Python scripts.
 The 2018 data has not yet been processed, but could use the most up to date libraries and metadata embedded in the FITS files.
